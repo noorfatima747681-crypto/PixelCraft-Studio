@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - PixelCraft Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="navbar-inner">
+      <a class="nav-logo" href="index.html" aria-label="PixelCraft Studio home">
+        <img class="nav-logo-img" src="assets/images/PixelCraft Studio Logo.png" alt="PixelCraft Studio logo" width="180" height="50" loading="lazy">
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="process.html">Process</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+
+       <a class="btn btn-white nav-cta" href="contact.html">Contact Us</a>
+
+      <button class="nav-hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+  <main>
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="services-header reveal" data-reveal>
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2 class="section-title" id="contact-heading">Start Your Project</h2>
+          <p class="section-sub">Have a project in mind? Let&#8217;s build something remarkable together.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal" data-reveal data-stagger="0">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a href="mailto:hello@pixelcraft.studio" class="contact-value">hello@pixelcraft.studio</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">New York, NY</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Available</span>
+              <span class="contact-value">Mon&#8211;Fri, 9am&#8211;6pm ET</span>
+            </div>
+            <div class="contact-social">
+              <a href="#" class="social-link" aria-label="Twitter">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3h7v4h3v-6h4a4 4 0 004-4v-6a4 4 0 00-4-4z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM1.75 17.05c-1.172 1.6-0.2 3.16 1.75 3.16h12.5c1.95 0 2.92-1.56 1.75-3.16-0.37-0.5-1.05-1-1.75-1H3.5c-0.7 0-1.38 0.5-1.75 1z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2" stroke="currentColor"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form reveal" data-reveal data-stagger="1">
+            <form class="contact-form-inner" action="https://formspree.io/f/xjyrpkka" method="POST" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Full Name</label>
+                  <input type="text" name="name" class="form-input" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Email Address</label>
+                  <input type="email" name="email" class="form-input" placeholder="you@company.com" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Project Details</label>
+                <textarea name="message" class="form-textarea" rows="5" placeholder="Tell us about your project..."></textarea>
+              </div>
+              <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+            <div class="form-message" id="formMessage" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">© 2026 PixelCraft Studio. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
